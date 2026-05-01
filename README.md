@@ -4,11 +4,11 @@ A simple and efficient Image Steganography tool developed in C that allows users
 
 ## 🚀 Features
 
-🔒 Encode secret message into an image
-🔍 Decode hidden message from image
-📁 Works with BMP image format
-⚡ Fast and lightweight implementation
-🧠 Uses Least Significant Bit (LSB) technique
+- 🔒 Encode secret message into an image
+- 🔍 Decode hidden message from image
+- 📁 Works with BMP image format
+- ⚡ Fast and lightweight implementation
+- 🧠 Uses Least Significant Bit (LSB) technique
 
 ## 🛠️ Technologies Used
 
@@ -17,13 +17,13 @@ A simple and efficient Image Steganography tool developed in C that allows users
 - Bitwise Operations
 
 ## 📂 Project Structure
-├── encode.c
-├── decode.c
-├── common.h
-├── main.c
-├── beautiful.bmp
-├── stego.bmp
-└── README.md
+- ├── encode.c
+- ├── decode.c
+- ├── common.h
+- ├── main.c
+- ├── beautiful.bmp
+- ├── stego.bmp
+- └── README.md
 
 ## ⚙️ How It Works
 
@@ -32,12 +32,14 @@ Secret data is embedded without visibly changing the image
 The same process is reversed to retrieve the hidden message
 
 ## ▶️ How to Run
+'''bash
+
 1. Encode Message
 ./a.out -e beautiul.bmp secret.txt
 2. Decode Message
 ./a.out -d stego.bmp
 
 ## Example
-Input: beautiful.bmp and secret.txt
-Output: stego.bmp (contains hidden message)
-Decoded Output: Displays the secret message (decoded.txt)
+- Input: beautiful.bmp and secret.txt
+- Output: stego.bmp (contains hidden message)
+- Decoded Output: Displays the secret message (decoded.txt)
