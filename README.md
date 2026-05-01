@@ -32,12 +32,11 @@ Secret data is embedded without visibly changing the image
 The same process is reversed to retrieve the hidden message
 
 ## ▶️ How to Run
-'''bash
-
-1. Encode Message
-./a.out -e beautiul.bmp secret.txt
-2. Decode Message
+```bash
+gcc *.c
+./a.out -e beautiful.bmp secret.txt
 ./a.out -d stego.bmp
+
 
 ## Example
 - Input: beautiful.bmp and secret.txt
